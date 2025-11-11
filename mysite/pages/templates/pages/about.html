@@ -1,0 +1,16 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>About Us</title>
+  <link rel="stylesheet" href="{% static 'pages/css/styles.css' %}">
+</head>
+<body>
+  <div class="container">
+    <h1>About Us</h1>
+    <p>This is the about page. A short paragraph describing the website or the author.</p>
+    <p><a href="{% url 'home' %}">Back to Home</a></p>
+  </div>
+</body>
+</html>
